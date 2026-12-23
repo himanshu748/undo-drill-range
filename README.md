@@ -31,8 +31,6 @@ model token or SigNoz account.
 
 Built for the Agents of SigNoz hackathon by WeMakeDevs (July 20 to 26, 2026), Track 1: AI and Agent Observability.
 
-The hackathon's two required files are [`observability/casting.yaml`](observability/casting.yaml) and [`observability/casting.yaml.lock`](observability/casting.yaml.lock): the Foundry config this project's SigNoz was actually installed from, so the whole telemetry stack is reproducible rather than described.
-
 ## Run it on your laptop
 
 You need Git and Node 22 or newer. A Hugging Face token is needed for live
